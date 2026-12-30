@@ -4,7 +4,7 @@
 
 <br>
 
-学生开发者，喜欢把想法做成能用的工具 —— 从 Windows 桌面效率软件，到 Android 应用，再到刷机模块，想到就动手，做了就开源。
+喜欢把想法做成能用的工具 —— 从 Windows 桌面效率软件，到 Android 应用，再到刷机模块，想到就动手，做了就开源。
 
 [![Followers](https://img.shields.io/github/followers/MUXIIDEA?style=flat-square&logo=github&label=Followers&color=0969da)](https://github.com/MUXIIDEA?tab=followers)
 [![Website](https://img.shields.io/badge/Website-thebugmuxi.xyz-8b5cf6?style=flat-square&logo=googlechrome&logoColor=white)](https://www.thebugmuxi.xyz)
